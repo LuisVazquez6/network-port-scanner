@@ -50,6 +50,7 @@ for port in range(1, 1025):
     t = threading.Thread(target=scan_port, args=(port,))
     threads.append(t)
     t.start()
+    
 
 for t in threads:
     t.join()
